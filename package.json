@@ -1,12 +1,26 @@
 {
   "name": "dsh-gilded-sidebar",
-  "version": "1.0.0",
-  "description": "Gilded Sidebar (鎏金侧栏) — a black-gold DeepSeek Harness skin with metallic gold sidebar text. Derived from black-gold-vip (MIT).",
+  "version": "1.0.1",
+  "description": "黑金风格 DeepSeek Harness 皮肤：保留左上角金属金品牌卡，把左侧栏全部文字染成金属金色。深浅主题自适应，纯 CSS，不改布局。基于 black-gold-vip（MIT）二次修改。",
   "type": "module",
   "exports": {
     ".": "./index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skin.json",
+    "skin.css",
+    "patches.css",
+    "light.png",
+    "dark.png",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
   "license": "MIT",
   "author": "jyz48prsbr-netizen",
   "keywords": [
