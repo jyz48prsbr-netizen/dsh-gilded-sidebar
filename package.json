@@ -1,6 +1,6 @@
 {
   "name": "dsh-gilded-sidebar",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "黑金风格 DeepSeek Harness 皮肤：保留左上角金属金品牌卡，把左侧栏全部文字染成金属金色。深浅主题自适应，纯 CSS，不改布局。基于 black-gold-vip（MIT）二次修改。",
   "type": "module",
   "exports": {
@@ -19,10 +19,11 @@
     "locale/*.json",
     "README.md",
     "LICENSE",
-    "THIRD_PARTY_NOTICES.md"
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md"
   ],
   "license": "MIT",
-  "author": "jyz48prsbr-netizen",
+  "author": "口口口口亦大",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -34,5 +35,16 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "homepage": "https://github.com/jyz48prsbr-netizen/dsh-gilded-sidebar#readme",
+  "bugs": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-gilded-sidebar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jyz48prsbr-netizen/dsh-gilded-sidebar.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }
