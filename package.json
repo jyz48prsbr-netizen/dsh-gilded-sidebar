@@ -1,6 +1,6 @@
 {
   "name": "dsh-gilded-sidebar",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "黑金风格 DeepSeek Harness 皮肤：保留左上角金属金品牌卡，把左侧栏全部文字染成金属金色。深浅主题自适应，纯 CSS，不改布局。基于 black-gold-vip（MIT）二次修改。",
   "type": "module",
   "exports": {

@@ -2,6 +2,15 @@
 
 本文件记录 `dsh-gilded-sidebar` 的版本变更。
 
+## 1.1.0 (2026-12-09)
+
+**变更**
+
+- 新增：左侧栏半透明动漫图铺底背景。图片以内嵌 data URI 写入 `patches.css`，无需新增文件、不改部署逻辑；`opacity: 0.16` + `pointer-events: none` + z-index 分层，保证原有金色文字可读、点击不受影响。
+- 同步 `skin.json` 的版本、tagline 与描述。
+
+功能逻辑零改动，纯 CSS 视觉追加。
+
 ## 1.0.2 (2026-12-06)
 
 首个发布到 npm registry 的版本。

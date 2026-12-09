@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Gilded Sidebar",
-    "description": "A black-gold DeepSeek Harness skin: keeps the metallic-gold brand card in the top-left corner and colors all left-sidebar text (navigation items, workspace title, session list, usage, etc.) in metallic gold. Adapts to both light and dark themes. Pure CSS — no design-token overrides, no layout changes, no functional changes. Enable it in the skin center; disabling restores the original look. Derived from black-gold-vip (MIT)."
+    "description": "A black-gold DeepSeek Harness skin: keeps the metallic-gold brand card in the top-left corner, colors all left-sidebar text (navigation items, workspace title, session list, usage, etc.) in metallic gold, and lays a semi-transparent anime image over the left sidebar (embedded in CSS, click-through and text remain readable). Adapts to both light and dark themes. Pure CSS — no design-token overrides, no layout changes, no functional changes. Enable it in the skin center; disabling restores the original look. Derived from black-gold-vip (MIT)."
   }
 }
