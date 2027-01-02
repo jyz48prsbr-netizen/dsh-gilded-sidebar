@@ -2,13 +2,18 @@
 
 本文件记录 `dsh-gilded-sidebar` 的版本变更。
 
+## 1.2.4 (2027-01-02)
+
+**UI 同步美化**
+
+- 皮肤元数据同步：skin.json 版本号对齐 package.json，tagline 与 description 同步实际 CSS 效果；patches.css 视觉不变。
+
 ## 1.2.3 (2026-12-28)
 
 **变更**
 
 - 将 `engines.dsh` 与 `dsh.compatibility.dsh` 下界对齐到当前 DSH 运行版本：`>=0.4.0-rc.1 <0.5.0-0`（`>=0.4.0-rc.1 <0.5.0-0`），明确支持 0.4.0-rc.1 及后续 0.4.x。
 - 经 DSH 0.4.0-alpha.1~3 升级指引与 `evaluatePluginCompatibility` 核对，无破坏性 API 命中；功能代码无变更。
-
 
 ## 1.2.2 (2026-12-24)
 
